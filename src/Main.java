@@ -7,6 +7,10 @@ public class Main {
         System.out.println(b);
     }
 
+    public static void saludar() {
+        System.out.println("Hola");
+    }
+
     public static boolean hola(int numero) {
         if (numero > 0) {
             return true;
